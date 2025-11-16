@@ -1,0 +1,2 @@
+// draftStore.ts
+

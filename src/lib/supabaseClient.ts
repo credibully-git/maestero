@@ -1,0 +1,2 @@
+// supabaseClient.ts
+
